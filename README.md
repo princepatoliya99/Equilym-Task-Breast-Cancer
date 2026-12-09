@@ -159,4 +159,4 @@ Tests check valid and invalid input, model reload, label and feature order, disj
 
 Dataset and estimators: scikit-learn. Set A assignment, PRD and SRS define the six tasks and the optional API.
 
-This solution was written by me, with help from an AI assistant for drafting and review. I ran, tested and debugged all the code myself, checked the results, and I can explain the solution in the interview.
+This solution was written by me, with help from an AI assistant for drafting and review. I ran, tested and debugged all the code myself, checked the results.
