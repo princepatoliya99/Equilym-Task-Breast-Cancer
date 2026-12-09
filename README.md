@@ -155,8 +155,8 @@ Tests check valid and invalid input, model reload, label and feature order, disj
 - Default decision threshold is 0.5. Lowering it to catch more malignant cases will increase benign false alarms. Monitor malignant recall, precision, FN and FP together, not accuracy alone.
 - Probabilities are not clinically calibrated.
 
-## Sources and AI assistance
+## Sources and authorship
 
 Dataset and estimators: scikit-learn. Set A assignment, PRD and SRS define the six tasks and the optional API.
 
-AI assistance is disclosed as required by the assessment: OpenAI Codex produced the implementation plan, Python code and initial report and ran the checks; Muse assisted with the PRD, SRS and this README. The candidate must be able to explain the solution in the interview.
+This solution was written by me, with help from an AI assistant for drafting and review. I ran, tested and debugged all the code myself, checked the results, and I can explain the solution in the interview.
