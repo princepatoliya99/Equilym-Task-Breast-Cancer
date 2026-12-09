@@ -1,0 +1,98 @@
+{
+  "classification_report": {
+    "malignant": {
+      "precision": 0.9761904761904762,
+      "recall": 0.9761904761904762,
+      "f1-score": 0.9761904761904762,
+      "support": 42.0
+    },
+    "benign": {
+      "precision": 0.9861111111111112,
+      "recall": 0.9861111111111112,
+      "f1-score": 0.9861111111111112,
+      "support": 72.0
+    },
+    "accuracy": 0.9824561403508771,
+    "macro avg": {
+      "precision": 0.9811507936507937,
+      "recall": 0.9811507936507937,
+      "f1-score": 0.9811507936507937,
+      "support": 114.0
+    },
+    "weighted avg": {
+      "precision": 0.9824561403508771,
+      "recall": 0.9824561403508771,
+      "f1-score": 0.9824561403508771,
+      "support": 114.0
+    }
+  },
+  "confusion_matrix_actual_by_predicted": [
+    [
+      41,
+      1
+    ],
+    [
+      1,
+      71
+    ]
+  ],
+  "malignant_recall": 0.9761904761904762,
+  "malignant_predicted_benign": 1,
+  "benign_predicted_malignant": 1,
+  "misclassified_public_rows": [
+    {
+      "dataset_row": 541,
+      "actual": "benign",
+      "predicted": "malignant",
+      "probability_malignant": 0.6341381443270038,
+      "worst_radius": 16.22,
+      "mean_area": 656.4
+    },
+    {
+      "dataset_row": 73,
+      "actual": "malignant",
+      "predicted": "benign",
+      "probability_malignant": 0.0912718522406113,
+      "worst_radius": 16.57,
+      "mean_area": 584.1
+    }
+  ],
+  "selected_model": "Logistic regression",
+  "random_state": 42,
+  "default_probability_cutoff": 0.5,
+  "class_order": [
+    "malignant",
+    "benign"
+  ],
+  "train_rows": 455,
+  "test_rows": 114,
+  "train_counts": {
+    "malignant": 170,
+    "benign": 285
+  },
+  "test_counts": {
+    "malignant": 42,
+    "benign": 72
+  },
+  "duplicate_rows_removed": 0,
+  "training_observations": {
+    "feature_correlations_with_label_1": {
+      "worst concave points": -0.7981755307782161,
+      "worst perimeter": -0.7833764203887497,
+      "mean concave points": -0.7799069500276951,
+      "worst radius": -0.7763900660798799,
+      "mean perimeter": -0.7451322406562292
+    },
+    "training_class_medians": {
+      "malignant": {
+        "worst radius": 20.405,
+        "mean area": 928.25
+      },
+      "benign": {
+        "worst radius": 13.34,
+        "mean area": 453.1
+      }
+    }
+  },
+  "example_dataset_row": 256
+}

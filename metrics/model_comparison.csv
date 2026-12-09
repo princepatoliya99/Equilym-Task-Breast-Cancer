@@ -1,0 +1,4 @@
+model,mean_accuracy,std_accuracy,mean_macro_f1,std_macro_f1,pooled_malignant_recall,pooled_malignant_misses,pooled_benign_false_alarms
+Stratified dummy,0.503296703,0.040763158,0.455349576,0.044698055,0.276470588,123,103
+Logistic regression,0.978021978,0.009828870,0.976425923,0.010609383,0.964705882,6,4
+Random forest,0.962637363,0.017855029,0.960185688,0.018762081,0.952941176,8,9

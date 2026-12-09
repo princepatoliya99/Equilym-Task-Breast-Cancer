@@ -1,0 +1,10 @@
+# Versions used to train and load the serialized pipeline.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.7.2
+matplotlib==3.10.6
+joblib==1.5.2
+# Optional HTTP interface, included for the three-command setup.
+fastapi==0.116.1
+uvicorn==0.35.0
